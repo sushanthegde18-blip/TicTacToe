@@ -2,13 +2,13 @@
 // displaying the board.
 
 int displayBoard(char board[]){
-    printf("----------------\n");
-    printf("| %c | %c | %c |\n",board[0],board[1],board[2]);
-    printf("----------------\n");
+    printf("-------------\n");
+    printf("| %c | %c | %c |\n",board[1],board[2],board[3]);
+    printf("-------------\n");
     printf("| %c | %c | %c |\n",board[4],board[5],board[6]);
-    printf("----------------\n");
+    printf("-------------\n");
     printf("| %c | %c | %c |\n",board[7],board[8],board[9]);
-    printf("----------------\n");
+    printf("-------------\n");
     return 0;
 }
 
